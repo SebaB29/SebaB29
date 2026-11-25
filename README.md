@@ -110,6 +110,7 @@ This profile documents my software development journey, featuring academic proje
   - [teoría-de-algoritmos](https://github.com/SebaB29/teoria-de-algortimos)
   - [taller-de-programación](https://github.com/SebaB29/taller-de-programacion)
   - [programación-concurrente](https://github.com/SebaB29/programacion-concurrente)
+  - [redes](https://github.com/SebaB29/redes)
   - [curso-sql](https://github.com/SebaB29/curso-sql)
 
 </details>
