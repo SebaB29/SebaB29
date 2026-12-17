@@ -84,7 +84,7 @@ This profile documents my software development journey, featuring academic proje
 <details>
 <summary><b>🎮 Games</b></summary>
 
-  - [tetris](https://github.com/SebaB29/tetris)
+  - [tetris](https://github.com/SebaB29/tetris) / [tetris-web](https://github.com/SebaB29/tetris-web)
   - [andypolis](https://github.com/SebaB29/andypolis)
   - [snake](https://github.com/SebaB29/snake)
   - [tateti](https://github.com/SebaB29/tateti)
