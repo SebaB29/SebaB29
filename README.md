@@ -88,7 +88,7 @@ This profile documents my software development journey, featuring academic proje
   - [snake](https://github.com/SebaB29/snake) / [snake-web](https://github.com/SebaB29/snake-web)
   - [tateti](https://github.com/SebaB29/tateti)
   - [chase](https://github.com/SebaB29/chase) / [chase-web](https://github.com/SebaB29/chase-web)
-  - [hangman-game](https://github.com/SebaB29/hangman-game)
+  - [hangman-game](https://github.com/SebaB29/hangman-game) / [hangman-game-web](https://github.com/SebaB29/hangman-game-web)
 
 </details>
 
