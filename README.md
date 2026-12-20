@@ -67,7 +67,6 @@ This profile documents my software development journey, featuring academic proje
   - [sistema-de-pedidos](https://github.com/SebaB29/sistema-de-pedidos) (Fullstack)
   - [chat-backend-service](https://github.com/SebaB29/chat-backend-service) (Backend)
   - [courtside](https://github.com/SebaB29/courtside) (Fullstack)
-  <!--- [casino-FIUBA](https://github.com/SebaB29/casino-FIUBA) (Backend)-->
 
 </details>
 
@@ -88,7 +87,7 @@ This profile documents my software development journey, featuring academic proje
   - [andypolis](https://github.com/SebaB29/andypolis)
   - [snake](https://github.com/SebaB29/snake) / [snake-web](https://github.com/SebaB29/snake-web)
   - [tateti](https://github.com/SebaB29/tateti)
-  - [chase](https://github.com/SebaB29/chase)
+  - [chase](https://github.com/SebaB29/chase) / [chase-web](https://github.com/SebaB29/chase-web)
   - [hangman-game](https://github.com/SebaB29/hangman-game)
 
 </details>
