@@ -1,17 +1,9 @@
 name: Generate Snake
 
 on:
-  # Corre automáticamente todos los días a las 00:00 UTC (21:00 hs de Argentina)
   schedule:
     - cron: "0 0 * * *"
-
-  # Permite ejecutarlo manualmente desde la pestaña "Actions"
   workflow_dispatch:
-
-  # Opcional: corre cada vez que hacés push a la rama main
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
@@ -22,15 +14,30 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate github-snake.svg and dark variant
+      - name: Generate Arcade Emerald snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: SebaB29
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#4ade80&color_dots=#13231a,#14532d,#166534,#22c55e,#86efac
 
-      - name: Push snake SVGs to the output branch
+      - name: Clean bottom progress bar from SVG
+        run: |
+          python3 - <<'EOF'
+          import glob, re
+
+          for path in glob.glob("dist/*.svg"):
+              svg = open(path, encoding="utf-8").read()
+              # Intenta eliminar rectángulos finos ubicados en la franja inferior (barra de carga)
+              svg_clean = re.sub(
+                  r'<rect[^>]*\bheight="(?:2|3|4|5|6|8)(?:\.\d+)?"[^>]*/>\s*',
+                  "",
+                  svg,
+              )
+              open(path, "w", encoding="utf-8").write(svg_clean)
+          EOF
+
+      - name: Push snake SVG to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
